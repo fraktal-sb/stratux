@@ -11,6 +11,8 @@ ogn/ddb.json
 ogn/esp-idf
 ogn/esp32-ogn-tracker
 build
+stratux.cbp
+stratux.layout
 
 *.mp4
 
